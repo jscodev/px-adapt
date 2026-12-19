@@ -1,0 +1,58 @@
+{
+  "name": "px-adapt",
+  "version": "1.0.0",
+  "title": "PxAdapt",
+  "description": "Lightweight CSS px adaptation plugin with explicit vw and scale modes, available as a browser runtime and a build-time PostCSS plugin",
+  "license": "MIT",
+  "author": "jscodev",
+  "homepage": "https://github.com/jscodev/px-adapt#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jscodev/px-adapt.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jscodev/px-adapt/issues"
+  },
+  "type": "module",
+  "main": "./lib/px-adapt.umd.cjs",
+  "module": "./lib/px-adapt.js",
+  "types": "./lib/px-adapt.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/px-adapt.d.ts",
+      "import": "./lib/px-adapt.js",
+      "require": "./lib/px-adapt.umd.cjs",
+      "default": "./lib/px-adapt.js"
+    }
+  },
+  "files": [
+    "lib",
+    "src",
+    "README.md",
+    "README.zh-CN.md"
+  ],
+  "keywords": [
+    "px-adapt",
+    "responsive",
+    "vw",
+    "scale",
+    "postcss",
+    "css",
+    "layout"
+  ],
+  "maintainers": [
+    "jscodev"
+  ],
+  "scripts": {
+    "build:types": "tsc -p tsconfig.json",
+    "build": "npm run build:types && vite build",
+    "test": "node --disable-warning=ExperimentalWarning --test --test-concurrency=1 tests/suites/",
+    "prerelease": "npm test",
+    "release": "npm run build && npm publish",
+    "tag": "node scripts/tag.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "vite": "^8.4.0"
+  }
+}

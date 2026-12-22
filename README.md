@@ -361,6 +361,8 @@ Invalid usage throws with a message naming the problem — nothing fails silentl
 
 This README is the complete manual — installation, both modes, API reference, options, migration, errors, and boundaries are all covered in this document. A Chinese translation is available at [README.zh-CN.md](./README.zh-CN.md) and ships with the npm package.
 
+- [Changelog](./CHANGELOG.md) — release notes for each version.
+
 Repository, issues, and updates: <https://github.com/jscodev/px-adapt>
 
 ## License

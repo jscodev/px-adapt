@@ -361,6 +361,8 @@ pxAdaptPlugin(options)
 
 本 README 即完整手册——安装、两种模式、API 参考、选项、迁移、错误与边界都在本文档内；英文原版位于 [README.md](./README.md)，并随 npm 包发布。
 
+- [变更日志](./CHANGELOG.zh-CN.md) — 各版本的发布说明。
+
 代码仓库、问题反馈与更新：<https://github.com/jscodev/px-adapt>
 
 ## 许可
